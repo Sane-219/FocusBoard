@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/苏志炎/Agent Project/**)",
+      "Bash(npm create *)",
+      "Bash(npx --yes create-vite@latest FocusBoard --template vue-ts)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(cp -r src client/)",
+      "Bash(cp -r public client/)",
+      "Bash(cp -r tests client/)"
+    ]
+  }
+}
